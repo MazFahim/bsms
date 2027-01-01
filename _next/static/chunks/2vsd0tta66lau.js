@@ -1,1 +1,0 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,95590,a=>{"use strict";var b=a.i(43476);a.s(["PrintButton",0,function({children:a}){return(0,b.jsx)("button",{type:"button",onClick:()=>window.print(),className:"button no-print bg-navy text-cream hover:bg-navy-soft",children:a})}])}]);
